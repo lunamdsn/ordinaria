@@ -1,0 +1,6 @@
+Madrid,Sevilla,120
+Sevilla,Valencia,90
+Madrid,Barcelona,150
+Barcelona,Bilbao,80
+Bilbao,Valencia,100
+Malaga,Madrid,140
